@@ -22,7 +22,7 @@ python3 -m service_blueprint graph examples/stack.toml
 Run the test suite with:
 
 ```sh
-./test.sh
+sh test.sh
 ```
 
 ## Configuration
