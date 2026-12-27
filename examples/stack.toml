@@ -1,0 +1,25 @@
+[[services]]
+name = "database"
+
+[[services.ports]]
+host = 5432
+container = 5432
+protocol = "tcp"
+
+[[services]]
+name = "api"
+depends_on = ["database"]
+
+[[services.ports]]
+host = 8080
+container = 8000
+protocol = "tcp"
+
+[[services]]
+name = "web"
+depends_on = ["api"]
+
+[[services.ports]]
+host = 3000
+container = 3000
+protocol = "tcp"
